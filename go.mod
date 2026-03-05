@@ -6,7 +6,7 @@ toolchain go1.24.0
 
 require (
 	github.com/bennyscetbun/jsongo v1.1.2
-	github.com/docker/cli v28.3.2+incompatible
+	github.com/docker/cli v29.2.0+incompatible
 	github.com/fsnotify/fsnotify v1.9.0
 	github.com/ftrvxmtrx/fd v0.0.0-20150925145434-c6d800382fff
 	github.com/gookit/color v1.5.4
